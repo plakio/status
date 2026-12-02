@@ -17,6 +17,11 @@ sites:
     slug: support
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
+  - name: Docs
+    url: https://docs.plak.io/panel/
+    slug: docs
+    maxResponseTime: 2000
+    icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: Community
     url: https://community.plak.io/
     maxResponseTime: 2000
