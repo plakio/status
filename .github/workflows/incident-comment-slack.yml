@@ -1,0 +1,33 @@
+name: Incident comment to Slack
+on:
+  issue_comment:
+    types: [created]
+permissions:
+  contents: read
+jobs:
+  notify:
+    if: |
+      !github.event.issue.pull_request &&
+      (contains(github.event.issue.labels.*.name, 'status') ||
+       contains(github.event.issue.labels.*.name, 'maintenance'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send comment to webhook
+        env:
+          WEBHOOK_URL: ${{ secrets.NOTIFICATION_CUSTOM_WEBHOOK_URL }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          COMMENT_URL: ${{ github.event.comment.html_url }}
+          COMMENT_USER: ${{ github.event.comment.user.login }}
+        run: |
+          jq -n \
+            --arg title "$ISSUE_TITLE" \
+            --arg url "$ISSUE_URL" \
+            --arg body "$COMMENT_BODY" \
+            --arg comment_url "$COMMENT_URL" \
+            --arg user "$COMMENT_USER" \
+            '{data:{message:("💬 *" + $title + "*\n" + $body + "\n<" + $url + "|Ver issue> · <" + $comment_url + "|Ver comentario> — @" + $user)}}' \
+          | curl -sS --fail-with-body -X POST \
+              -H 'Content-Type: application/json' \
+              --data @- "$WEBHOOK_URL"
