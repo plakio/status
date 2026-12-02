@@ -7,8 +7,9 @@ sites:
     url: https://plak.io/
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
-  - name: Dashboard
+  - name: Cloud Panel
     url: https://cloud.plak.io/login
+    slug: dashboard
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: Support Portal
@@ -19,8 +20,9 @@ sites:
     url: https://community.plak.io/
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
-  - name: NSLookup
+  - name: "Lookup - WHOIS & DNS"
     url: https://lookup.plak.io/
+    slug: ns-lookup
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: Sandbox
@@ -48,10 +50,14 @@ status-website:
   introTitle: "Plak Status"
   introMessage: Plak system status, uptime, and incident history
   navbar:
-    - title: Status
-      href: /
     - title: Support
       href: https://support.plak.io/
+    - title: Docs
+      href: https://docs.plak.io/
+    - title: Cloud Panel
+      href: https://cloud.plak.io/
+    - title: Website
+      href: https://plak.io/
 
 workflowSchedule:
   graphs: "0 0 * * *"
