@@ -50,14 +50,14 @@ status-website:
   introTitle: "Plak Status"
   introMessage: Plak system status, uptime, and incident history
   navbar:
-    - title: Support
-      href: https://support.plak.io/
     - title: Docs
       href: https://docs.plak.io/
-    - title: Cloud Panel
-      href: https://cloud.plak.io/
+    - title: Support
+      href: https://support.plak.io/
     - title: Website
       href: https://plak.io/
+    - title: Login
+      href: https://cloud.plak.io/
 
 workflowSchedule:
   graphs: "0 0 * * *"
