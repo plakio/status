@@ -36,8 +36,12 @@ status-website:
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   # baseUrl: /your-repo-name
   cname: plakstatus.com
-  theme: light
-  logoUrl: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-logo.svg
+  # Signal theme: palette in themeUrl, rhythm/typography in the extra stylesheet.
+  themeUrl: https://plakstatus.com/plak-theme.css
+  links:
+    - rel: stylesheet
+      href: https://plakstatus.com/plak-signal.css
+  logoUrl: https://plakstatus.com/plak-logo-white.svg
   favicon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.png
   faviconSvg: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   name: Plak
