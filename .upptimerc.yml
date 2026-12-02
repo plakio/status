@@ -9,11 +9,12 @@ sites:
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: Cloud Panel
     url: https://cloud.plak.io/login
-    slug: dashboard
+    slug: panel
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: Support Portal
     url: https://support.plak.io/
+    slug: support
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: Community
@@ -22,7 +23,7 @@ sites:
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: "Lookup - WHOIS & DNS"
     url: https://lookup.plak.io/
-    slug: ns-lookup
+    slug: lookup
     maxResponseTime: 2000
     icon: https://raw.githubusercontent.com/plakio/uptime/master/assets/plak-icon.svg
   - name: Sandbox
