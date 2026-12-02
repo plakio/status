@@ -1,0 +1,63 @@
+/* Propuesta 3 — Plak Signal · paleta
+   Solo tokens de color y lockup de marca. El ritmo, la tipografía y los
+   detalles viven en plak-signal.css, que se carga después de global.css
+   con `status-website.links`. */
+
+:root {
+  --body-background-color: #f6f8fb;
+  --body-text-color: #111d37;
+  --card-background-color: #ffffff;
+  --nav-background-color: #111d37;
+  --nav-border-bottom-color: #111d37;
+  --nav-current-border-bottom-color: #93ef60;
+  --card-border-color: #e4e7ed;
+
+  --down-border-left-color: #b52b43;
+  --down-background-color: #fdecef;
+  --degraded-border-left-color: #f5a623;
+  --up-border-left-color: #93ef60;
+
+  --tag-color: #ffffff;
+  --tag-up-background-color: #93ef60;
+  --tag-down-background-color: #b52b43;
+  --tag-degraded-background-color: #f5a623;
+  --change-background-color: #e9eeff;
+
+  --error-button-border-color: #2345db;
+  --error-button-background-color: #3156f5;
+  --error-button-color: #ffffff;
+  --submit-button-border-color: #2345db;
+  --submit-button-background-color: #3156f5;
+  --submit-button-color: #ffffff;
+
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+
+/* El navbar navy necesita texto claro; no hay variable de Upptime para esto. */
+html nav a {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+html nav a[aria-current="page"] {
+  color: #ffffff;
+}
+
+/* Lockup de marca como en el panel: nube + Plak. con el punto azul. */
+nav .container .logo img[src] {
+  height: 26px;
+  margin-right: 10px;
+  border-radius: 6px;
+}
+
+nav .container .logo div {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.08em;
+}
+
+nav .container .logo div::after {
+  content: ".";
+  color: #8aa2ff;
+}
